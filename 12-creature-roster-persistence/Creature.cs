@@ -1,3 +1,5 @@
+using System.Reflection.Metadata.Ecma335;
+
 public class Creature
 {
     public string Name { get; set; }
@@ -13,4 +15,12 @@ public class Creature
 
     // TODO: Det er valgfritt om konvertering/parsing legges her
     // eller i egne metoder/klasser.
+//Konvertering fra list to string 
+public string ToFileLine()
+    {
+         return $"{Name},{Species},{Energy}";
+    
+    }
+
+
 }
